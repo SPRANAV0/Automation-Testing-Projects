@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Test output
+.pytest_cache/
+reports/
+allure-results/
+allure-report/
+
+# Editor, OS and local tooling
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.github/modernize/
+~$*.xlsx
