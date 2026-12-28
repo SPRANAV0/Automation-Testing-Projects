@@ -38,7 +38,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="C:\Users\Admin\Desktop\Desktop\Banking_API_Automation\venv"
+VIRTUAL_ENV="C:\Users\Admin\Desktop\Desktop\Selenium Testing Using Python\Selenium-Testing-Projects-Using-Python\API Testing Basics\venv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"
